@@ -1,0 +1,10 @@
+{
+  "name": "quickcook-api",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "groq-sdk": "^0.7.0"
+  }
+}
